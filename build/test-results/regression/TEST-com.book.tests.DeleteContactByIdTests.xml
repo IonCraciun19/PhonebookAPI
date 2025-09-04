@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.book.tests.DeleteContactByIdTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-04T19:42:44.740Z" hostname="IONCRACIUN" time="0.686">
+  <properties/>
+  <testcase name="deleteByIdSuccessTest" classname="com.book.tests.DeleteContactByIdTests" time="0.686"/>
+  <system-out><![CDATA[21:42:43.337 [Test worker] INFO  com.book.core.TestBase -- Start test: deleteByIdSuccessTest with data: []
+21:42:45.427 [Test worker] INFO  com.book.core.TestBase -- PASSED: deleteByIdSuccessTest
+21:42:45.427 [Test worker] INFO  com.book.core.TestBase -- *************************************
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

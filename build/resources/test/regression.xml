@@ -1,0 +1,29 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Suite1" verbose="1">
+    <test name="Login">
+        <classes>
+            <class name="com.book.tests.LoginTests">
+                <methods>
+                    <include name=".*Success.*"></include>
+                </methods>
+            </class>
+            <class name="com.book.tests.AddContactTests">
+                <methods>
+                    <include name=".*Success.*"></include>
+                </methods>
+            </class>
+            <class name="com.book.tests.GetContactTests">
+                <methods>
+                    <include name=".*Success.*"></include>
+                </methods>
+            </class>
+            <class name="com.book.tests.DeleteContactByIdTests">
+                <methods>
+                    <include name=".*Success.*"></include>
+                </methods>
+            </class>
+            <class name="com.book.tests.DeleteAllContactsTests"/>
+        </classes>
+    </test>
+</suite>

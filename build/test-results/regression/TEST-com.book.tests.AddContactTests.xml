@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.book.tests.AddContactTests" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-09-04T19:42:38.269Z" hostname="IONCRACIUN" time="3.592">
+  <properties/>
+  <testcase name="addContactSuccessTest[0](ContactDto(id=null, name=Oliver1, lastName=Kan, email=kan@gm.com, phone=1234567890, address=Berlin, description=goalkeeper))" classname="com.book.tests.AddContactTests" time="0.69"/>
+  <testcase name="addContactSuccessTest[1](ContactDto(id=null, name=Oliver2, lastName=Kan, email=kan@gm.com, phone=123456789012345, address=Berlin, description=goalkeeper))" classname="com.book.tests.AddContactTests" time="0.656"/>
+  <testcase name="addContactSuccessTest[2](ContactDto(id=null, name=Oliver3, lastName=Kan, email=kan@gm.com, phone=1234567890123, address=Berlin, description=goalkeeper))" classname="com.book.tests.AddContactTests" time="0.665"/>
+  <system-out><![CDATA[21:42:37.472 [Test worker] INFO  com.book.core.TestBase -- Start test: addContactSuccessTest with data: [ContactDto(id=null, name=Oliver1, lastName=Kan, email=kan@gm.com, phone=1234567890, address=Berlin, description=goalkeeper)]
+21:42:38.960 [Test worker] INFO  com.book.core.TestBase -- PASSED: addContactSuccessTest
+21:42:38.960 [Test worker] INFO  com.book.core.TestBase -- *************************************
+21:42:38.961 [Test worker] INFO  com.book.core.TestBase -- Start test: addContactSuccessTest with data: [ContactDto(id=null, name=Oliver2, lastName=Kan, email=kan@gm.com, phone=123456789012345, address=Berlin, description=goalkeeper)]
+21:42:40.429 [Test worker] INFO  com.book.core.TestBase -- PASSED: addContactSuccessTest
+21:42:40.429 [Test worker] INFO  com.book.core.TestBase -- *************************************
+21:42:40.430 [Test worker] INFO  com.book.core.TestBase -- Start test: addContactSuccessTest with data: [ContactDto(id=null, name=Oliver3, lastName=Kan, email=kan@gm.com, phone=1234567890123, address=Berlin, description=goalkeeper)]
+21:42:41.861 [Test worker] INFO  com.book.core.TestBase -- PASSED: addContactSuccessTest
+21:42:41.861 [Test worker] INFO  com.book.core.TestBase -- *************************************
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

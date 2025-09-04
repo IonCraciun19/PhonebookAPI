@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.book.tests.GetContactTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-04T19:42:42.620Z" hostname="IONCRACIUN" time="0.714">
+  <properties/>
+  <testcase name="getContactsSuccessTest" classname="com.book.tests.GetContactTests" time="0.714"/>
+  <system-out><![CDATA[21:42:41.863 [Test worker] INFO  com.book.core.TestBase -- Start test: getContactsSuccessTest with data: []
+3931916f-a1d1-4ae0-97cc-debe69fa37c6 ***** Oliver1
+==============================================
+6b802e5a-7dc8-4b1f-a3c1-309e6c4c1d13 ***** Oliver2
+==============================================
+28504051-f174-4d01-8d74-844c07cb6f80 ***** Oliver3
+==============================================
+21:42:43.335 [Test worker] INFO  com.book.core.TestBase -- PASSED: getContactsSuccessTest
+21:42:43.335 [Test worker] INFO  com.book.core.TestBase -- *************************************
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

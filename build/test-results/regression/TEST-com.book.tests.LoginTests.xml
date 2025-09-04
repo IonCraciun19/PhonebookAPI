@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.book.tests.LoginTests" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-09-04T19:42:33.781Z" hostname="IONCRACIUN" time="3.664">
+  <properties/>
+  <testcase name="loginSuccessTest" classname="com.book.tests.LoginTests" time="1.707"/>
+  <testcase name="loginSuccessTest2" classname="com.book.tests.LoginTests" time="1.953"/>
+  <system-out><![CDATA[21:42:33.777 [Test worker] INFO  com.book.core.TestBase -- Start test: loginSuccessTest with data: []
+eyJhbGciOiJIUzI1NiJ9.eyJyb2xlcyI6WyJST0xFX1VTRVIiXSwic3ViIjoiaWdyZWNrMjVAbWFpbC5jb20iLCJpc3MiOiJSZWd1bGFpdCIsImV4cCI6MTc1NzYxNDk1NSwiaWF0IjoxNzU3MDE0OTU1fQ.0O-AivaMtiaRE5geR9R9XF7FLKRI_7XmlGwqRToou9A
+21:42:35.490 [Test worker] INFO  com.book.core.TestBase -- PASSED: loginSuccessTest
+21:42:35.490 [Test worker] INFO  com.book.core.TestBase -- *************************************
+21:42:35.491 [Test worker] INFO  com.book.core.TestBase -- Start test: loginSuccessTest2 with data: []
+eyJhbGciOiJIUzI1NiJ9.eyJyb2xlcyI6WyJST0xFX1VTRVIiXSwic3ViIjoiaWdyZWNrMjVAbWFpbC5jb20iLCJpc3MiOiJSZWd1bGFpdCIsImV4cCI6MTc1NzYxNDk1NSwiaWF0IjoxNzU3MDE0OTU1fQ.0O-AivaMtiaRE5geR9R9XF7FLKRI_7XmlGwqRToou9A
+21:42:37.447 [Test worker] INFO  com.book.core.TestBase -- PASSED: loginSuccessTest2
+21:42:37.447 [Test worker] INFO  com.book.core.TestBase -- *************************************
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
