@@ -14,5 +14,3 @@ gradlew.bat
 /gradlew
 
 *.log
-# Project exclude paths
-/build/

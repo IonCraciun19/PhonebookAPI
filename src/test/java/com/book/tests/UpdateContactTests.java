@@ -2,79 +2,83 @@ package com.book.tests;
 
 import com.book.core.TestBase;
 import com.phonebook.dto.ContactDto;
+import com.phonebook.endpoints.ContactApi;
 import io.restassured.http.ContentType;
-import io.restassured.response.ValidatableResponse;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 import static com.phonebook.data.ObjectsData.auth;
 import static com.phonebook.data.ObjectsData.contactDto;
+import static com.phonebook.endpoints.AuthApi.login;
+import static com.phonebook.endpoints.ContactApi.*;
 import static io.restassured.RestAssured.given;
-import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.containsString;
 import static org.hamcrest.Matchers.equalTo;
 
 public class UpdateContactTests extends TestBase {
 
-    String token;
     String id;
+    String token;
 
     @BeforeMethod
     public void preRequest(){
-
-        String responseToken =given()
-                .contentType(ContentType.JSON)
-                .body(auth)
-                .when()
-                .post("user/login/usernamepassword")
-                .then().statusCode(200)
+        String responseToken =login(auth).statusCode(200)
                 .extract().path("token");
 
         token = responseToken;
 
-        String message = given()
-                .header(AUTH, token)
-                .contentType(ContentType.JSON)
-                .body(contactDto)
-                .when()
-                .post("contacts")
-                .then()
+        String message = addContact(AUTH, token,contactDto)
                 .assertThat().statusCode(200)
                 .extract().path("message");
-    }
 
-    @Test
-    public void addContactForUpdateTest(){
-        given()
-                .header(AUTH, token)
-                .contentType(ContentType.JSON)
-                .body(ContactDto.builder()
-                        .id("1")
-                        .name("Ilias")
-                        .lastName("Reisser")
-                        .email("ilress32@gm.com")
-                        .phone("01234213453456")
-                        .address("Schworstadt")
-                        .description("Manager"))
-                .when()
-                .post("contacts")
-                .then()
-                .assertThat().statusCode(200)
-                .assertThat().body("message", containsString("Contact was added!"));
+        String[] split=message.split(": ");
+        id = split[1];
     }
 
     @Test
     public void updateContactSuccessTest(){
-        id = "1";
-       String message =
-                given()
+
+        ContactDto newContact = ContactDto.builder()
+                .id(id)
+                .name("Vaness")
+                .lastName("Rogg")
+                .email("inoster123@gmail.com")
+                .phone("0123412341234")
+                .address("Lisabon")
+                .description("Manager")
+                .build();
+        given()
                 .header(AUTH, token)
+                .contentType(ContentType.JSON)
+                .body(newContact)
                 .when()
-                .put("contacts/" + contactDto.getName())
+                .put("contacts")
                 .then()
-                .assertThat().statusCode(203)
-                        .extract().path("message");
-        System.out.println(message);
+                .assertThat().statusCode(200)
+                .assertThat().body("message", equalTo("Contact was updated"));
+    }
+
+    @Test
+    public void updateContactWithWrongIdTest(){
+        ContactDto updateContactWrongId = ContactDto.builder()
+                .id("2345franker34567")
+                .name("Leon")
+                .lastName("Serafimer")
+                .email("ranke12@gm.com")
+                .phone("0912345677445")
+                .address("Patagonia")
+                .description("extrasens")
+                .build();
+
+        given()
+                .header(AUTH, token)
+                .contentType(ContentType.JSON)
+                .body(updateContactWrongId)
+                .when()
+                .put("contacts")
+                .then()
+                .assertThat().statusCode(400)
+                .assertThat().body("message",containsString("not found in your contacts!"));
     }
 }
 
